@@ -1,0 +1,43 @@
+/* .personal-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.image-text-auto {
+    position: absolute;
+    top: 30%;
+    left: 8%;
+    transform: translateY(-50%);
+} */
+
+.auto-banner {
+    width: 100%;
+    height: 400px; 
+    /* background-image: url('../../../Assets/images/Auto-Loan.jpg'); */
+    background-image: url('../../../Assets/images/car-loan-12.jpg');
+    background-size: cover; 
+    /* background-position: center; */
+    background-repeat: no-repeat; 
+  }
+  
+  .auto-banner-content {
+    display: flex;
+    align-items: center;
+    height: 100%; 
+  }
+
+  
+  @media screen and (max-width: 600px) {
+    .auto-banner {
+      height: 150px;
+    }
+
+    .about-route-head{
+      font-size: 15px;
+    }
+    .auto-banner-content{
+      font-size: 15px;
+    }
+  }

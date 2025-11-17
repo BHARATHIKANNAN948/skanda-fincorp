@@ -1,0 +1,26 @@
+.about-cost-container{
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.about-cost-icon{
+    display: inline;
+    background-color: #1b7cdf;
+    color: white;
+    padding: 15px;
+    border-radius: 100px;
+}
+
+.about-cost-h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.about-cost-side{
+    border-right: 1px solid lightgray;
+}
+
+.about-cost-p{
+    color: gray;
+}

@@ -1,0 +1,127 @@
+
+
+  /* plan */
+  .plan-card{
+    padding: 60px;
+    border-radius: 5px 0px 0px 5px;
+    border-left: 1px solid #410a79;
+    border-top: 1px solid #410a79;
+    border-bottom: 1px solid #410a79;
+  }
+
+  .plan-card-head-1{
+    color: gray;
+  }
+
+  .plan-card-head-2{
+    display: inline;
+    background-color: rgb(224, 243, 254);
+    color:  #410a79;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 0px 20px 20px 0px;
+  }
+
+  .plan-card-content{
+    font-size: 15px;
+  }
+
+  .plan-card-2{
+    padding: 60px 60px 0px 60px;
+    border-radius: 0px 5px 5px 0px;
+   border: 1px solid green;
+  }
+
+  .plan-card-head-3{
+    background-color: rgb(156, 243, 156);
+   color: green;
+    display: inline;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 0px 20px 20px 0px;
+  }
+  
+  .plan-icon-design{
+    background-color: rgb(224, 243, 254);
+    color:  #410a79;
+    padding: 5px;
+    border-radius: 5px;
+  }
+
+  .plan-icon-design-1{
+    background-color: rgb(156, 243, 156);
+    color: green;
+    padding: 5px;
+    border-radius: 5px;
+  }
+
+  /* types of policies */
+
+  .types-policy-conatiner{
+    background-color: rgb(231, 246, 255);
+    border-radius: 10px;
+  }
+
+  .types-policy-imgs{
+    border-radius: 10px;
+    /* height: 100px;
+    width: 250px; */
+  }
+
+  .types-policy-header{
+    font-size: 25px;
+    margin-bottom: 20px;
+    color:  #410a79;
+  }
+
+  .types-policy-header-1{
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: green;
+  }
+
+  
+  .types-policy-conatiner-1{
+    background-color: rgb(203, 250, 203);
+    border-radius: 10px;
+  }
+
+  /* features */
+
+  .feature-biggy{
+    color:  #410a79;
+    display:  inline !important;
+  }
+
+  .feature-biggy-btn{
+    background-color: rgb(231, 246, 255);
+    color:  #410a79;
+    padding: 7px;
+    border-radius: 10px;
+    font-size: 15px;
+  }
+
+  .feature-biggy-btn-1{
+    background-color: rgb(203, 250, 203);
+    color: green;
+  padding: 7px;
+    border-radius: 10px;
+    font-size: 15px;
+  }
+
+  /* work */
+
+  .work-card-header{
+    font-size: 20px;
+    color: gray;
+  }
+
+  .work-card-content{
+    font-size: 15px;
+  }
+
+  .work-head-con{
+    text-align: left;
+  }

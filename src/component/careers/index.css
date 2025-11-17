@@ -1,0 +1,27 @@
+.image-career-route{
+    position: absolute;
+    top: 63%;
+    left: 26%;
+    transform: translateY(-50%);
+}
+
+.career-banner {
+    width: 100%;
+    height: 300px; 
+    background-image: url('../../Assets/images/career-2.jpg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+  }
+  
+  .career-banner-content {
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+  }
+
+  @media screen and (max-width: 600px) {
+    .career-banner {
+      height: 150px;
+    }
+  }

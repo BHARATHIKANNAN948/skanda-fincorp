@@ -1,0 +1,158 @@
+
+.contact-left-content {
+    background-color: #2b2b2b;
+    color: #ffffff; 
+    padding: 60px 60px 60px 100px !important;
+    border-radius: 10px;
+    text-align: left; 
+    /* padding-left: 200px; */
+
+}
+
+.contact-left-title {
+    color: #bcbcbc;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.contact-left-subtitle {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.contact-left-line {
+    width: 70px;
+    border: 1px solid #ffffff; 
+    margin: 10px 0;
+}
+
+.contact-left-parag {
+    color: #bcbcbc; 
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.contact-left-deatils {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    transition: color 0.3s ease;
+    text-decoration: none;
+
+}
+.contact-left-deatils-address {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+    transition: color 0.3s ease; 
+}
+
+.contact-left-details-icon {
+    color: #f04e30; 
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+
+.contact-left-deatils:hover {
+    color: #f04e30; 
+}
+
+.contact-left-deatils:hover .contact-left-details-icon {
+    color: #f04e30; 
+}
+.contact-link {
+   
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+   margin-left: 4px;
+
+}
+
+.contact-link:hover {
+    color: #f04e30; 
+}
+
+/* Right Section */
+
+.contact-right-content{
+    background-color: #2b2b2b;
+    /* color: #ffffff;  */
+    padding: 60px 60px 60px 60px !important;
+    border-radius: 10px;
+    text-align: left; 
+    background-color:#f7f7f7;
+}
+.contact-right-title {
+    color: #bcbcbc;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.contact-right-subtitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+}
+
+.contact-right-line {
+    width: 70px;
+    border: 1px solid #ff5722;
+}
+
+.contact-form {
+    margin-top: 30px;
+}
+
+/* Remove all borders and add a bottom border */
+.contact-form-input {
+    border: none; 
+    border-bottom: 2px solid #ccc; 
+    outline: none; 
+    box-shadow: none; 
+    border-radius: 0; 
+    line-height: 1.5em;padding: 015px 0px 03px 0px; 
+    margin: 0px 0px 025px 0px;
+    padding: 10px; 
+    font-size: 16px; 
+    transition: border-color 0.3s ease; 
+}
+
+/* Change border color on focus */
+.contact-form-input:focus {
+    border-bottom: 2px solid #f04e30; /* Red border on focus */
+}
+
+.contact-form-submit {
+    background-color: #ff5722;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form-submit:hover {
+    background-color: #e64a19;
+}
+.label-form{
+    text-align: right;
+    
+}
+

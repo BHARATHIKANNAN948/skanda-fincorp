@@ -1,0 +1,36 @@
+.about-card-heater{
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.about-card-img{
+    border-radius: 10px;
+}
+
+.about-card-box{
+    display: inline;
+    color: #1b7cdf;
+    border: 1px solid rgb(210, 208, 208);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.about-card-tap{
+    border: 1px solid rgb(210, 208, 208);
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.about-card-con-us{
+    font-size: 20px;
+    color: gray;
+}
+
+.about-card-con-us-1{
+    font-size: 20px;
+    color: black;
+}
+
+.navlink-about-three{
+    color: #1b7cdf;
+}

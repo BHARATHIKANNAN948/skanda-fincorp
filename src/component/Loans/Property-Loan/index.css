@@ -1,0 +1,29 @@
+.property-loan-banner {
+    width: 100%;
+    height: 300px; 
+    background-image: url('../../../Assets/images/property-loan1.jpg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+  }
+  
+  .property-loan-banner-content {
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+  }
+  
+  @media screen and (max-width: 600px) {
+    .property-loan-banner {
+      height: 150px;
+    }
+    .banner-he-con{
+      font-size: 15px;
+    }
+    .about-route-home{
+      font-size: 13px;
+    }
+    .homeloan-page-r{
+      font-size: 13px;
+    }
+  }

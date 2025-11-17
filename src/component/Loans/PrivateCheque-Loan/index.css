@@ -1,0 +1,29 @@
+
+.private-banner {
+    width: 100%;
+    height: 300px; 
+    background-image: url('../../../Assets/images/privatecheque.jpg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+  }
+  
+  .private-banner-content {
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+  }
+
+  @media screen and (max-width: 600px) {
+    .private-banner {
+      height: 150px;
+    }
+
+    .banner-he-con{
+      font-size: 15px;
+    }
+    .private-banner-content {
+      font-size: 11px;
+    }
+
+  }

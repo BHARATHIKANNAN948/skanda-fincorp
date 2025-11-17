@@ -1,0 +1,25 @@
+
+/* .banner-hole-con{
+    background-color: rgb(240, 245, 247);
+} */
+
+.banner-footer-con{
+    background-color: #1b7cdf;
+    color: white;
+}
+
+.banner-foot-para{
+    font-size: 25px;
+}
+
+.banner-foot-btn{
+    border: none;
+    padding: 10px 30px 10px 30px;
+    border-radius: 3px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: red;
+    color: white;
+    letter-spacing: 2px;
+}
+

@@ -1,0 +1,16 @@
+.full-personal-container{
+    background-color: rgb(241, 180, 90);
+    margin-top: 50px;
+}
+
+.full-personal-header{
+    font-weight: bold;
+    color: white;
+}
+
+.full-container-btn{
+    border: none;
+    padding: 15px;
+    background-color: rgb(232, 26, 143);
+    color: white;
+}

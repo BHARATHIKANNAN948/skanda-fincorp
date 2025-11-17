@@ -1,0 +1,272 @@
+/* .personal-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.image-text-personal {
+    position: absolute;
+    top: 70%;
+    left: 22%;
+    transform: translateY(-50%);
+} */
+
+
+.personal-banner {
+  width: 100%;
+  height: 300px;
+  background-image: url('../../../Assets/images/Personal-Loan.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.personal-banner-content {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+@media screen and (max-width: 600px) {
+  .personal-banner {
+    height: 150px;
+  }
+
+}
+
+/* .personal-about-card{
+    background-color: rgb(255, 246, 236);
+} */
+
+.personal-card-header {
+  font-weight: 700;
+  color: #1b7cdf;
+  font-size: 30px;
+}
+
+.personal-card-para {
+  color: rgb(99, 97, 97);
+}
+
+/* personal-form */
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-card {
+  background-color: #f6fafd;
+}
+
+.form-header-con {
+  font-weight: bold;
+}
+
+.form-container form .form-row {
+  display: flex;
+  margin: 32px 0;
+}
+
+form .form-row .input-data {
+  width: 100%;
+  height: 40px;
+  margin: 0 20px;
+  position: relative;
+}
+
+form .form-row .textarea {
+  height: 70px;
+}
+
+.input-data input,
+.textarea textarea {
+  background-color: transparent;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  font-size: 17px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.12);
+}
+
+.input-data input:focus~label,
+.textarea textarea:focus~label,
+.input-data input:valid~label,
+.textarea textarea:valid~label {
+  transform: translateY(-20px);
+  font-size: 14px;
+  color: #1b7cdf;
+}
+
+.textarea textarea {
+  resize: none;
+  padding-top: 10px;
+}
+
+.input-data label {
+  position: absolute;
+  pointer-events: none;
+  bottom: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  right: 85%;
+  color: gray;
+}
+
+.input-data .form-name {
+  position: absolute;
+  pointer-events: none;
+  bottom: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  right: 75%;
+  color: gray;
+}
+
+.input-data .form-name-1 {
+  position: absolute;
+  pointer-events: none;
+  bottom: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  right: 87%;
+  color: gray;
+}
+
+.textarea label {
+  width: 100%;
+  bottom: 40px;
+  background: #fff;
+}
+
+.input-data .underline {
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  right: 50%;
+}
+
+.input-data .underline:before {
+  position: absolute;
+  content: "";
+  height: 2px;
+  width: 100%;
+  background: #1b7cdf;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.input-data input:focus~.underline:before,
+.input-data input:valid~.underline:before,
+.textarea textarea:focus~.underline:before,
+.textarea textarea:valid~.underline:before {
+  transform: scale(1);
+}
+
+.form-btn-page {
+  border: none;
+  padding: 15px;
+  background-color: #1b7cdf;
+  color: white;
+}
+
+.form-btn-page:hover {
+  background-color: #320361;
+
+}
+
+@media (max-width: 700px) {
+  .form-container .text {
+    font-size: 30px;
+  }
+
+  .form-container form {
+    padding: 10px 0 0 0;
+  }
+
+  .form-container form .form-row {
+    display: block;
+  }
+
+  form .form-row .input-data {
+    margin: 35px 0 !important;
+  }
+
+  .submit-btn .input-data {
+    width: 40% !important;
+  }
+}
+
+/* offer */
+
+.offer-card {
+  border: none;
+  background-color: rgb(251, 253, 231);
+}
+
+.offer-header {
+  font-weight: 500;
+  font-size: 28px;
+}
+
+.offer-content {
+  color: rgb(118, 111, 111);
+}
+
+.offer-card-loan {
+  border: none;
+  background-color: rgb(232, 248, 242);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card-loan:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* personal */
+
+.personal-choose-card {
+  border: none;
+  text-align: left;
+  box-shadow: 0 20px 20px -6px rgb(222, 219, 219);
+}
+
+.personal-choose-header {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.toggle-icon {
+  float: right;
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+.policy-main-co {
+  border: 1px solid lightgray;
+  border-radius: 0px;
+  padding: 20px;
+}
+
+.policy-bg {
+  background-color: transparent !important;
+}
+
+.policy-header {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.policy-head-personal {
+  color: rgb(35, 61, 125);
+}

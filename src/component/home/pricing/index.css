@@ -1,0 +1,23 @@
+
+.pricing-row{
+    display: flex;
+    justify-content: center;
+}
+
+.pricing-content{
+    margin-top: -10px;
+    font-size: 15px;
+    color: gray;
+}
+
+.home-last-btn{
+    border: 1px solid rgb(221, 95, 95);
+    color: rgb(221, 95, 95);
+    padding: 10px 20px 10px 20px;
+    background-color: transparent;
+}
+
+.home-last-btn:hover{
+    border: 1px solid #1b7cdf;
+    color: #1b7cdf;
+}

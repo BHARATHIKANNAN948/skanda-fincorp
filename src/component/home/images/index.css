@@ -1,0 +1,142 @@
+#carouselExampleFade {
+    height: 500px;
+    overflow: hidden;
+}
+
+.custom-carousel-image {
+    height: 500px;
+    object-fit: cover; 
+    /* opacity: 0.6; */
+}
+
+.carousel {
+    margin: 20px 0;
+}
+
+.carousel-caption-1{
+    right: 0rem !important;
+    top: 13.7rem !important;
+}
+.carousel-caption-2{
+    right: 0rem !important;
+    top: 12.7rem !important;
+}
+.carousel-caption-3{
+    right: 0rem !important;
+    top: 10.3rem !important;
+}
+
+.carusoul-header{
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.carusoul-button{
+    border: none;
+    padding: 10px 30px 10px 30px;
+    background-color: Red;
+    color: white;
+    font-weight: 700;
+}
+
+.carusoul-contact-no{
+    font-weight: 700;
+    color: rgb(235, 235, 85);
+}
+
+.carusoul-rate{
+    color: rgb(235, 235, 85);
+
+}
+
+.bussiness-banner-icon{
+    font-size: 40px;
+    color: red;
+}
+
+.bussiness-offer-let{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.bussiness-name-content{
+    color: gray;
+    font-size: 14px;
+}
+
+.banner-bottom-color-icons{
+    margin-top: -20px;
+    background-color: rgb(239, 237, 237);
+    /* margin-top: -20px !important; */
+}
+
+.bussiness-banner-con{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 15px;
+}
+
+.bussiness-banner-con-2{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 15px;
+}
+
+.business-col-container{
+    border-right: 1px solid rgb(170, 170, 170);
+}
+
+/*  */
+
+.banner-bottom-color-icon-top{
+    background-color: #1b7cdf;
+    /* background-color: #670064; */
+    /* background-color: #be2aeb; */
+    /* background-color: #21194B; */
+    margin-top: -20px !important;
+
+}
+
+.bussiness-banner-con-1{
+    display: flex;
+    justify-content: center;
+    text-align: left;
+    gap: 10px;
+    color: white;
+}
+
+.carusol-arrows{
+    /* border: 3px solid white; */
+    /* padding: 10px;
+    color: white !important;
+    border-radius: 5px; */
+    color: #000;
+    font-size: 25px;
+}
+
+@media screen and (max-width: 600px) {
+    .carusoul-header {
+      font-size: 30px;
+    }
+    .carousel-caption-2{
+        right: 0rem !important;
+        top: 5.8rem !important;
+    }
+    .carousel-caption-3{
+        right: 0rem !important;
+        top: 1.5rem !important;
+    }
+    .home-card-img-s{
+        height: 200px;
+    }
+    .bussiness-banner-con{
+        margin-left: -43px;
+    }
+  }
+
+  .banner-sub-link{
+    text-decoration: none;
+    color: black;
+  }

@@ -1,0 +1,37 @@
+.contact-icon{
+    font-size: 25px;
+    color:#410a79;
+
+}
+
+.contact_number{
+    font-size: 20px;
+    color:rgb(110, 110, 110);
+}
+
+.gmail-link-gopage{
+    text-decoration: none;
+}
+.contact-main-side{
+    border-right: 1px solid lightgray;
+    border-left: 1px solid lightgray;
+}
+.contact-main1-side{
+    border-right: 1px solid lightgray;
+   
+}
+.contact-main2-side{
+    border-right: 1px solid lightgray;
+    
+}
+
+
+.call-base-container{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.call-base-header{
+    font-weight: 600;
+    font-size: 20px;
+}

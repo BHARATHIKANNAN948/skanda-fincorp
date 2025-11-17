@@ -1,0 +1,25 @@
+.card-button-learn{
+    font-family: 'Lato', sans-serif;
+    background-color: red;
+    border: none;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.card-header-learn{
+    font-family: 'Lato', sans-serif;
+    font-weight: lighter;
+    /* font-size: 40px; */
+    font-weight: 500;
+}
+
+.card-content-learn{
+    font-family: 'Lato', sans-serif;
+      color: rgb(141, 137, 137);
+}
+
+@media screen and (max-width: 600px) {
+    .home-card-img-s {
+      width: 200px;
+    }
+  }

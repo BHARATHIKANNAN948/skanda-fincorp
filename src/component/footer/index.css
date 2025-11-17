@@ -1,0 +1,52 @@
+.footer-icon-name {
+    text-decoration: none;
+    background-color: white;
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+.footer-icon-name-1 {
+    text-decoration: none;
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+.right-arrow-footer {
+    font-size: 12px;
+    margin-right: 5px;
+    color: rgb(203, 201, 201);
+}
+
+.footer-main-container {
+    background-color: #1b7cdf;
+}
+
+.footer-last-foot {
+    background-color: #350b5f;
+    padding: 10px;
+    margin-bottom: -20px;
+}
+
+
+.mail-size-bg {
+    font-size: 20px;
+}
+
+.footer-gmail-link-go {
+    color: white !important;
+}
+
+.footer-copy-main{
+    text-align: right;
+}
+
+@media screen and (max-width: 900px) {
+    .footer-copy-main{
+        text-align: center;
+    }
+}
+
+
+.footer-copyrihts{
+    font-size: 15.6px;
+}

@@ -1,0 +1,24 @@
+.machinery-banner {
+    width: 100%;
+    height: 300px; 
+    background-image: url('../../../Assets/images/machinary-loan.jpg');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+  }
+  
+  .machinery-banner-content {
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+  }
+
+  @media screen and (max-width: 600px) {
+    .machinery-banner  {
+      height: 150px;
+    }
+
+    .about-route-head{
+      font-size: 15px;
+    }
+  }

@@ -1,0 +1,36 @@
+/* .personal-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.image-text-auto-cibil {
+    position: absolute;
+    top: 48%;
+    left: 8%;
+    transform: translateY(-50%);
+} */
+
+.cibil-banner {
+    width: 100%;
+    height: 300px; 
+    background-image: url('../../Assets/images/cibil-score-1.png');
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+  }
+  
+  .cibil-banner-content {
+    display: flex;
+    align-items: center; 
+    height: 100%; 
+  }
+
+  
+  @media screen and (max-width: 600px) {
+    .cibil-banner {
+      height: 150px;
+    }
+  
+  }

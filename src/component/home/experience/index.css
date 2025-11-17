@@ -1,0 +1,53 @@
+.exprience-first-column{
+    background-color: #1b7cdf;
+    color: white;
+    padding: 25px;
+    text-align: right;
+}
+
+.exprience-skanda-header{
+    font-weight: 600;
+}
+
+.exprience-skanda-content{
+    color: rgb(246, 243, 243);
+}
+
+.exprience-card-full{
+    background-color: #a8cff7;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+.exprience-card-full-2{
+    background-color: #a8cff7;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    margin-top: 5px;
+}
+.exprience-card-full-1{
+    background-color: #a8cff7;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    margin-left: 5px;
+}
+
+.exprience-skanda-icon{
+    padding-left: 25px;
+    margin-top: 25px;
+    font-size: 30px;
+    color: red;
+}
+
+.exprience-second-column{
+    background-color: rgb(237, 87, 87);
+}
+
+.exprience-second-card-header{
+    font-weight: 600;
+}
+.exprience-second-card-header-1{
+    color:white;
+}

@@ -1,0 +1,46 @@
+.mcard-title{
+    text-decoration: none;
+    font-weight: lighter;
+    font-size: 20px;
+    }
+    .mcard-button-learn{
+        border: 1px solid #1b7cdf;
+        padding: 10px;
+        border-radius: 4px;
+        background-color: transparent;
+    }
+    .mcard-button-learn:hover{
+        background-color: #1b7cdf;
+        color: white;
+    }
+    
+    
+.second-card-hover-home {
+    border: 1px solid lightgray;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.second-card-hover-home:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.home-card-btn-apply{
+    border: none;
+    padding: 5px;
+    background-color: transparent;
+    border-bottom: 1px solid rgb(231, 85, 85);
+    color: rgb(231, 85, 85);
+}
+
+.home-card-btn-apply:hover{
+    color: #1b7cdf;
+    border-bottom: 1px solid #1b7cdf;
+}
+
+.home-card-2-icon{
+    font-size: 40px;
+    color: red;
+
+}
